@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 16:45:31",
+ "generated": "2026-12-25 16:45:32",
  "mode": "close",
  "units": [
   {
@@ -42,40 +42,40 @@
   "HKD": {
    "buy": null,
    "sell": null,
-   "mid": 4.2192
+   "mid": 4.2144
   },
   "CNY": {
    "buy": null,
    "sell": null,
-   "mid": 4.9509
+   "mid": 4.9429
   },
   "_source": "Yahoo Finance 匯率（備援）",
-  "_time": "2026-12-24 16:45"
+  "_time": "2026-12-25 16:45"
  },
  "rows": [
   {
-   "date": "2026-12-24",
-   "timestamp": "2026-12-24 16:45:31",
+   "date": "2026-12-25",
+   "timestamp": "2026-12-25 16:45:32",
    "code": "FII",
    "name": "工業富聯",
    "ticker": "601138.SS",
    "currency": "CNY",
-   "price_date": "2026-12-24",
-   "close": 36.65,
-   "prev_close": 36.44,
-   "chg_pct": 0.576,
+   "price_date": "2026-12-25",
+   "close": 35.36,
+   "prev_close": 36.65,
+   "chg_pct": -3.52,
    "shares": 19844092284,
    "shares_source": "yahoo",
-   "mcap_local": 727286012488,
-   "fx": 4.9509,
+   "mcap_local": 701687115274,
+   "fx": 4.9429,
    "fx_source": "Yahoo Finance 匯率（備援）",
-   "mcap_twd": 3600720319228,
-   "prev_mcap_twd": 3580088349933,
+   "mcap_twd": 3468369242088,
+   "prev_mcap_twd": 3594902031128,
    "method": "close"
   },
   {
-   "date": "2026-12-24",
-   "timestamp": "2026-12-24 16:45:31",
+   "date": "2026-12-25",
+   "timestamp": "2026-12-25 16:45:32",
    "code": "FHH",
    "name": "鴻海精密",
    "ticker": "2317.TW",
@@ -94,8 +94,8 @@
    "method": "close"
   },
   {
-   "date": "2026-12-24",
-   "timestamp": "2026-12-24 16:45:31",
+   "date": "2026-12-25",
+   "timestamp": "2026-12-25 16:45:32",
    "code": "FIT",
    "name": "鴻騰精密",
    "ticker": "6088.HK",
@@ -107,15 +107,15 @@
    "shares": 7116351572,
    "shares_source": "yahoo",
    "mcap_local": 16438771724,
-   "fx": 4.2192,
+   "fx": 4.2144,
    "fx_source": "Yahoo Finance 匯率（備援）",
-   "mcap_twd": 69358465658,
-   "prev_mcap_twd": 67707078732,
+   "mcap_twd": 69279559554,
+   "prev_mcap_twd": 67630051339,
    "method": "close"
   },
   {
-   "date": "2026-12-24",
-   "timestamp": "2026-12-24 16:45:31",
+   "date": "2026-12-25",
+   "timestamp": "2026-12-25 16:45:32",
    "code": "FVT",
    "name": "鴻華先進",
    "ticker": "2258.TW",
@@ -134,23 +134,23 @@
    "method": "close"
   },
   {
-   "date": "2026-12-24",
-   "timestamp": "2026-12-24 16:45:31",
+   "date": "2026-12-25",
+   "timestamp": "2026-12-25 16:45:32",
    "code": "FIH",
    "name": "富智康",
    "ticker": "2038.HK",
    "currency": "HKD",
    "price_date": "2026-12-24",
-   "close": 14.74,
+   "close": 14.82,
    "prev_close": 14.45,
-   "chg_pct": 2.007,
+   "chg_pct": 2.561,
    "shares": 781946330,
    "shares_source": "yahoo",
-   "mcap_local": 11525888725,
-   "fx": 4.2192,
+   "mcap_local": 11588444372,
+   "fx": 4.2144,
    "fx_source": "Yahoo Finance 匯率（備援）",
-   "mcap_twd": 48630029709,
-   "prev_mcap_twd": 47673265328,
+   "mcap_twd": 48838339961,
+   "prev_mcap_twd": 47619029531,
    "method": "close"
   }
  ],
